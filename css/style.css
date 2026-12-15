@@ -1454,6 +1454,119 @@ button:hover{
     line-height: 28px;
 }
 
+/* Chef Section */
+#chef{
+    background-color: #ffffff;
+    padding: 60px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+
+}
+
+#chef h2{
+    width: 100%;
+    text-align: center;
+    font-size: 44px;
+    font-weight: 800;
+    color: #222222;
+    margin-bottom: 22px;
+    position: relative;
+}
+
+#chef span{
+    display: inline-block;
+    width: 70px;
+    height: 3px;
+    border-radius: 50% 50% 50% 50%;
+    background-color: #ff3b30;
+    vertical-align: middle;
+    margin: 10px 50px;
+    position: relative;
+}
+
+#chef span ::before{
+    content: "";
+    width: 8px;
+    height: 8px;
+    background-color: #ff3b30;
+    border-radius: 50%;
+    position: absolute;
+    top: -2px;
+}
+
+#chef h2 span:first-child::before{
+    right: -12px;
+}
+
+#chef h2 span:last-child::before{
+    left: -12px;
+}
+
+#chef .chef-content{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#chef article{
+    margin: 10px;
+    width: 300px;
+    height: 400px;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 12px rgba(0,0,0, 0.3);
+}
+
+#chef article:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+#chef article img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+#chef .chef-content h3{
+    font-size: 25px;
+    margin: 0 15px;
+}
+
+#chef .chef-content p{
+    font-size: 15px;
+    font-weight: 400;
+    padding: 5px 16px;
+    color: #666666;
+}
+
+#chef .chef-social{
+    display: flex;
+    justify-content: center;
+    gap: 10px;  
+}
+
+#chef .chef-social:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+#chef .chef-social img{
+    margin-top: 10px;
+    width: 40px;
+    height: 40px;
+}
+
+
 /*Statistics*/
 #statistics {
     background-color: #ffffff;
