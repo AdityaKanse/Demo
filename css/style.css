@@ -1381,11 +1381,10 @@ button:hover{
 
 /* Mission Vision */
 
-#mission-vision {
+#mission-vision{
     background-color: #ffffff;
-    padding: 0 80px;
+    padding: 0px 80px;
 }
-
 #mission-vision>h2{
     text-align: center;
     font-size: 42px;
@@ -1394,45 +1393,36 @@ button:hover{
     margin-bottom: 50px;
     position: relative;
 }
-
 #mission-vision>h2::after{
     content: "";
     display: block;
     width: 70px;
     height: 3px;
-    background-color: #ff6b00 ;
+    background-color: #ff6b00;
     margin: 12px auto 0;
 }
-
 #mission-vision>div{
     display: flex;
     justify-content: center;
 }
-
 #mission-vision article{
     flex: 1;
     display: flex;
     align-items: center;
     gap: 22px;
     background-color: #fff9f4;
-    padding: 35pc;
+    padding: 35px;
     border: 1px solid #ffe5d2;
-}
 
+}
 #mission-vision article:first-child{
     border-radius: 15px 0 0 15px;
     border-right: none;
 }
-
-#mission-vision article:last-child{
-    border-radius: 0 15px 15px 0;
-}
-
 #mission-vision article:last-child{
     border-radius: 0 15px 15px 0;
     border-left: 1px solid #ffd8bf;
 }
-
 #mission-vision article img{
     width: 65px;
     height: 65px;
@@ -1441,13 +1431,11 @@ button:hover{
     padding: 15px;
     box-sizing: border-box;
 }
-
 #mission-vision article h3{
     font-size: 24px;
     color: #222222;
     margin-bottom: 10px;
 }
-
 #mission-vision article p{
     color: #555555;
     font-size: 16px;
@@ -1455,17 +1443,17 @@ button:hover{
 }
 
 /* Chef Section */
-#chef{
+/*chef Section*/
+#chef {
     background-color: #ffffff;
     padding: 60px 30px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 18px;
-
 }
 
-#chef h2{
+#chef h2 {
     width: 100%;
     text-align: center;
     font-size: 44px;
@@ -1475,18 +1463,18 @@ button:hover{
     position: relative;
 }
 
-#chef span{
+#chef span {
     display: inline-block;
     width: 70px;
     height: 3px;
     border-radius: 50% 50% 50% 50%;
-    background-color: #ff3b30;
+    background: #ff3b30;
     vertical-align: middle;
     margin: 10px 50px;
     position: relative;
 }
 
-#chef span ::before{
+#chef span::before {
     content: "";
     width: 8px;
     height: 8px;
@@ -1496,15 +1484,15 @@ button:hover{
     top: -2px;
 }
 
-#chef h2 span:first-child::before{
+#chef h2 span:first-child::before {
     right: -12px;
 }
 
-#chef h2 span:last-child::before{
+#chef h2 span:last-child::before {
     left: -12px;
 }
 
-#chef .chef-content{
+#chef .chef-content {
     width: 100%;
     height: 400px;
     display: flex;
@@ -1512,17 +1500,17 @@ button:hover{
     gap: 15px;
 }
 
-#chef article{
+#chef article {
     margin: 10px;
     width: 300px;
     height: 400px;
-    background: #ffffff;
+    background-color: #ffffff;
     border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 8px 12px rgba(0,0,0, 0.3);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3);
 }
 
-#chef article:hover{
+#chef article:hover {
     transform: scale(1.03);
     transition: 0.3s;
 }
@@ -1536,31 +1524,31 @@ button:hover{
     display: block;
 }
 
-#chef .chef-content h3{
+#chef .chef-content h3 {
     font-size: 25px;
     margin: 0 15px;
 }
 
-#chef .chef-content p{
+#chef .chef-content p {
     font-size: 15px;
     font-weight: 400;
     padding: 5px 16px;
     color: #666666;
 }
 
-#chef .chef-social{
+#chef .chef-social {
     display: flex;
     justify-content: center;
-    gap: 10px;  
+    gap: 10px;
 }
 
-#chef .chef-social:hover{
+#chef .chef-social:hover {
     transform: scale(1.03);
     transition: 0.3s;
     cursor: pointer;
 }
 
-#chef .chef-social img{
+#chef .chef-social img {
     margin-top: 10px;
     width: 40px;
     height: 40px;
